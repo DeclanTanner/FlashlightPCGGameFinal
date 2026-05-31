@@ -1,0 +1,9 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+FileOpenOrder/
+.vs/
+*.sln
+.claude/
+CLAUDE.md
